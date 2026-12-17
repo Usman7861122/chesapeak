@@ -1,0 +1,31 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Footer from '../components/astro/Footer.astro';
+import Header from '../components/react/Header';
+import { AboutHero, AboutStory, AboutValues, AboutCare } from '../components/react/AboutPage';
+import Provider from '../components/react/Provider';
+import Team from '../components/react/Team';
+import Insurance from '../components/react/Insurance';
+import Testimonials from '../components/react/Testimonials';
+import Locations from '../components/react/Locations';
+import Contact from '../components/react/Contact';
+---
+<BaseLayout
+  title="About Chesapeake Wellness Center | Family Practice in Elkton & Cecilton, MD"
+  description="Meet Chesapeake Wellness Center, a family practice and addiction medicine clinic led by Dr. Paul Katz, DO, with offices in Elkton and Cecilton, Maryland. Call 410-275-8156."
+>
+  <Header client:load />
+  <main id="main">
+    <AboutHero client:load />
+    <AboutStory client:visible />
+    <AboutValues client:visible />
+    <Provider client:visible />
+    <Team client:visible />
+    <AboutCare client:visible />
+    <Insurance client:visible />
+    <Testimonials client:visible />
+    <Locations client:visible />
+    <Contact client:visible />
+  </main>
+  <Footer />
+</BaseLayout>

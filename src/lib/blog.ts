@@ -1,0 +1,188 @@
+export type Section = { h: string; p?: string[]; list?: string[] };
+export type Post = { slug: string; tag: string; title: string; excerpt: string; date: string; img: string; alt: string; intro: string; sections: Section[]; related: string[] };
+
+export const POSTS: Post[] = [
+  {
+    slug: 'finding-a-chronic-lower-back-stiffness-alignment-doctor-near-me-how-osteopathic-care-restores-mobility', tag: 'Osteopathic Care', date: '2026-12-08',
+    title: 'Finding a Chronic Lower Back Stiffness Alignment Doctor Near Me', excerpt: 'How osteopathic care can restore mobility and ease the stiffness that keeps you from moving freely.',
+    img: '/images/blog-back-pain.webp', alt: 'Older man sitting on a sofa holding his lower back',
+    intro: 'When lower back stiffness will not go away, simple jobs like getting dressed or sitting at a desk can feel hard. Medicine from the store and stretching may only help for a short time.',
+    sections: [
+      { h: 'Why does chronic lower back stiffness happen?', p: ['Everyday strain adds up. Long hours of sitting, heavy lifting, old sports injuries and poor posture can pull the spine, pelvis and muscles out of balance, which leads to tension that keeps coming back.'] },
+      { h: 'Home care or a professional?', p: ['For mild tightness that lasts about a week to ten days, gentle walking, heat or ice and light stretching can help.'], list: ['Stiffness lasts more than two weeks', 'Morning stiffness takes more than 30 minutes to ease', 'Pain or numbness spreads into your hips or legs', 'Your movement is limited', 'You would like a drug-free option'] },
+      { h: 'How we can help', p: ['Dr. Paul Katz, DO, uses osteopathic manipulative treatment (OMT), a gentle, hands-on method that helps improve movement of the spine and pelvis. Your visit may also include a physical exam and on-site LabCorp testing to look for other causes, plus care for related conditions such as high blood pressure and diabetes.'] },
+    ],
+    related: ['severe-body-aches-and-joint-stiffness-find-a-hands-on-doctor-near-you', 'sharp-lower-back-pain-passing-kidney-stones-in-cecilton-md-what-to-expect-and-when-to-seek-care'],
+  },
+  {
+    slug: 'uncontrolled-blood-sugar-symptoms-who-to-see-in-elkton-md', tag: 'Diabetes', date: '2026-12-08',
+    title: 'Uncontrolled Blood Sugar Symptoms: Who to See in Elkton, MD', excerpt: 'Know the warning signs of uncontrolled blood sugar and where to turn for local, caring treatment.',
+    img: '/images/blog-blood-sugar.webp', alt: 'Hand using a lancet and glucose meter to check blood sugar',
+    intro: 'High blood sugar often builds slowly, so the signs are easy to miss. Knowing what to look for helps you get care early.',
+    sections: [
+      { h: 'Common symptoms', list: ['Frequent thirst and urination', 'Tiredness and weakness that will not lift', 'Blurry vision', 'Cuts that heal slowly or infections that return', 'Tingling or numbness in the hands and feet', 'Weight loss you cannot explain'] },
+      { h: 'Home care or a doctor?', p: ['If you already have prediabetes or type 2 diabetes, a small, short rise may ease with water, a brisk 15-minute walk and a meal that pairs protein with vegetables.', 'See a provider if symptoms last more than a few days, your home readings stay high, or you notice new numbness, foot sores or vision changes. Nausea, vomiting, fruity-smelling breath, confusion or severe shortness of breath need emergency care.'] },
+      { h: 'Who to see in Elkton', p: ['A family physician is a good first stop. Our primary care team offers on-site LabCorp testing, individualized diabetes plans and care for related conditions such as high blood pressure and kidney strain.'] },
+    ],
+    related: ['5-ways-to-prevent-common-diabetes-complications', 'high-blood-pressure-spike-headaches-cecilton-elkton-md'],
+  },
+  {
+    slug: 'suboxone-doctor-accepting-maryland-medicaid', tag: 'Addiction Medicine', date: '2026-11-05',
+    title: 'Find a Suboxone Doctor Accepting Maryland Medicaid Near You', excerpt: 'What to look for in an addiction medicine provider, and how Maryland Medicaid coverage can fit in.',
+    img: '/images/blog-medicaid.webp', alt: 'Doctor writing a prescription beside a medication bottle',
+    intro: 'If you are looking for opioid addiction treatment close to home, it helps to know what to expect and how coverage works.',
+    sections: [
+      { h: 'How Suboxone fits in', p: ['Opioid addiction is a long-term condition that changes the brain\u2019s reward system. Suboxone combines buprenorphine and naloxone. Buprenorphine eases withdrawal and cravings, and naloxone discourages misuse. It is one option in medication-assisted treatment (MAT).'] },
+      { h: 'What to expect at your first visit', list: ['Dr. Katz or Patricia Powell, CFNP, reviews your history, substance use and goals', 'If Suboxone is right for you, you get a personal plan', 'Our staff review your Medicaid coverage with you', 'Follow-up visits check your progress and adjust treatment'] },
+      { h: 'More than a medicine', p: ['Medication works best as part of a broader program that can include counseling and behavioral support. You can start fresh or transfer from another program.'] },
+      { h: 'Supporting recovery at home', p: ['Build a steady daily routine, avoid known triggers and lean on a support network. Keep your appointments, and call the office promptly if you have severe withdrawal, strong cravings or distress.'] },
+    ],
+    related: ['suboxone-addiction-clinic-accepting-medicaid-in-elkton-md', 'understanding-how-suboxone-helps-patients-kick-opioid-addiction'],
+  },
+  {
+    slug: 'high-blood-pressure-spike-headaches-cecilton-elkton-md', tag: 'High Blood Pressure', date: '2026-11-05',
+    title: 'Care for High Blood Pressure Spike Headaches in Cecilton and Elkton', excerpt: 'Severe headaches with dizziness or blurred vision can be a sign of a blood pressure spike.',
+    img: '/images/dbp-2.webp', alt: 'A smiling doctor checking a patient',
+    intro: 'A sudden, strong headache with dizziness or blurred vision may be a sign that your blood pressure has spiked. This needs prompt attention.',
+    sections: [
+      { h: 'Why it happens', p: ['A spike puts strain on the blood vessels in the brain, which can cause pain, dizziness and vision changes. Very high readings can signal a hypertensive crisis, which can lead to stroke, heart attack or organ damage. Long-term high blood pressure stiffens artery walls, and stress hormones can make spikes worse.'] },
+      { h: 'How we evaluate it', list: ['A review of your medical history', 'Repeated blood pressure readings', 'A physical exam, including a check for neurological signs', 'Blood, urine or imaging tests when needed'] },
+      { h: 'Treatment', p: ['Care may include medicines such as ACE inhibitors, beta-blockers or calcium channel blockers, along with a plan for food, activity and stress. A hypertensive crisis needs immediate treatment.'] },
+      { h: 'At home and red flags', p: ['Track your pressure with a home monitor, take medicines as prescribed and keep follow-up visits. Get emergency care right away for a severe headache, chest pain, shortness of breath or sudden vision changes.'] },
+    ],
+    related: ['uncontrolled-blood-sugar-symptoms-who-to-see-in-elkton-md', 'primary-care-doctor-taking-maryland-physicians-care-medicaid'],
+  },
+  {
+    slug: 'primary-care-doctor-taking-maryland-physicians-care-medicaid', tag: 'Insurance', date: '2026-10-27',
+    title: 'Primary Care for Maryland Physicians Care Medicaid Members in Cecil County', excerpt: 'Finding a primary care doctor who accepts Maryland Physicians Care Medicaid in Cecil County.',
+    img: '/images/svc-fm-2.webp', alt: 'A doctor talking with a patient at a family practice',
+    intro: 'Chesapeake Wellness Center cares for Maryland Physicians Care Medicaid members in Cecil, Kent and Queen Anne\u2019s Counties, with offices in Cecilton and Elkton.',
+    sections: [
+      { h: 'Comprehensive primary care', p: ['Your care plan is built with current medical knowledge for conditions such as high blood pressure, type 2 diabetes and opioid dependence. Same-day sick visits, chronic condition care and on-site LabCorp testing are part of the practice.'] },
+      { h: 'Your first visit', p: ['Our staff check your Medicaid coverage and handle insurance paperwork. New patient forms may be completed ahead of time, and your first visit may include testing on site.'] },
+      { h: 'Covered care', p: ['Care can include medicine for blood pressure and diabetes, medication-assisted treatment for opioid dependence, preventive services and osteopathic manipulative treatment for muscle and joint pain. Please call to confirm what your plan covers.'] },
+      { h: 'Between visits', p: ['We teach home blood pressure checks, diabetes foot care and glucose tracking. Seek urgent care for a severe headache with vision changes or for chest pain.'] },
+    ],
+    related: ['suboxone-doctor-accepting-maryland-medicaid', 'high-blood-pressure-spike-headaches-cecilton-elkton-md'],
+  },
+  {
+    slug: 'severe-flank-pain-treatment-cecilton-md', tag: 'Kidney Care', date: '2026-10-27',
+    title: 'Severe Flank Pain Treatment in Cecilton & Elkton, MD', excerpt: 'An overview of sudden, intense side pain and when to seek care in Cecil County.',
+    img: '/images/kid-1.webp', alt: 'A medical professional holding a tablet during a kidney exam visit',
+    intro: 'Flank pain, the pain in your side below the ribs, can interrupt work, family life and sleep. Finding the cause is the first step to relief.',
+    sections: [
+      { h: 'What causes it', p: ['The kidneys are the most common source. A kidney stone irritates tissue and causes strong cramping as it moves down the ureter. Strained flank muscles can also hurt, and they contain many pain-sensing nerves.'] },
+      { h: 'How we find the cause', list: ['A detailed history and an on-site urinalysis at your first visit', 'For a suspected stone: imaging such as CT or ultrasound, and sometimes a 24-hour urine test', 'For muscle pain: a physical exam and, when needed, ultrasound'] },
+      { h: 'Treatment', p: ['Stone care can include anti-inflammatory medicine, alpha-blockers, a hydration plan and steps to prevent more stones. Muscle and joint care can include osteopathic manual techniques, injections and physical therapy.'] },
+      { h: 'At home, and when to get help', p: ['Drink plenty of water, use heat or ice for muscle pain and strain your urine to catch a stone. Get immediate care for high fever with flank pain, trouble urinating, or pain that medicine does not control.'] },
+    ],
+    related: ['sharp-lower-back-pain-passing-kidney-stones-in-cecilton-md-what-to-expect-and-when-to-seek-care', '5-things-you-can-do-to-help-prevent-kidney-stones'],
+  },
+  {
+    slug: 'suboxone-addiction-clinic-accepting-medicaid-in-elkton-md', tag: 'Addiction Medicine', date: '2026-09-01',
+    title: 'Suboxone Addiction Clinic Accepting Medicaid in Elkton, MD', excerpt: 'Seeking help for opioid dependence at a local clinic that accepts Medicaid.',
+    img: '/images/add-3.webp', alt: 'A doctor advising a patient about their treatment plan',
+    intro: 'Asking for help with opioid dependence takes courage. Our Elkton and Cecilton offices offer judgment-free, local care and accept Medicaid.',
+    sections: [
+      { h: 'Why willpower is not enough', p: ['Opioid dependence changes brain chemistry. Suboxone, a buprenorphine and naloxone medicine, can ease withdrawal and cravings, and it is taken at home as an outpatient medicine.'] },
+      { h: 'Quitting alone or with a clinic', p: ['Stopping suddenly can bring strong withdrawal, with symptoms that can peak within the first few days. Tolerance drops, so returning to use can raise the risk of overdose. With medical care, withdrawal is easier to manage, your plan is individual and medicine is paired with counseling.'] },
+      { h: 'Why choose us', list: ['Dr. Paul Katz, DO, is certified in addiction medicine and anesthesiology', 'Recovery programs, on-site LabCorp blood work, primary care and osteopathic treatment under one roof', 'All Maryland Medicaid plans, Medicare and many private insurers accepted'] },
+      { h: 'Take the first step', p: ['Call 410-275-8156 to set up a confidential consultation. Our staff will help check your benefits before your first visit.'] },
+    ],
+    related: ['suboxone-doctor-accepting-maryland-medicaid', 'understanding-how-suboxone-helps-patients-kick-opioid-addiction'],
+  },
+  {
+    slug: 'severe-body-aches-and-joint-stiffness-find-a-hands-on-doctor-near-you', tag: 'Osteopathic Care', date: '2026-09-01',
+    title: 'Severe Body Aches and Joint Stiffness? Find a Hands-On Doctor', excerpt: 'Persistent aches and long-lasting morning stiffness, and a hands-on care option.',
+    img: '/images/jp-2.webp', alt: 'A provider checking a patient\u2019s movement',
+    intro: 'Aches and stiffness that will not ease can point to something deeper than a tough day.',
+    sections: [
+      { h: 'What may be behind it', list: ['Osteoarthritis or inflammatory arthritis', 'Spine or pelvis out of alignment', 'Fibromyalgia', 'Hormone or metabolic imbalances', 'Autoimmune conditions'] },
+      { h: 'Home care or a visit?', p: ['Mild, short-lived aches often respond to rest, alternating heat and cold, and gentle movement. See a doctor if stiffness lasts 30 to 60 minutes after waking, aches do not improve in 3 to 5 days, movement becomes limited, or you also have fever, unexplained tiredness, weight change or swelling.'] },
+      { h: 'Why a hands-on doctor', p: ['Doctors of Osteopathic Medicine (DOs) look at the body as one connected system, including how bones, muscles, ligaments and nerves work together. We offer osteopathic manipulative treatment, on-site LabCorp testing for inflammation and hormone markers, and primary care for conditions such as diabetes and high blood pressure.'] },
+    ],
+    related: ['finding-a-chronic-lower-back-stiffness-alignment-doctor-near-me-how-osteopathic-care-restores-mobility', 'severe-flank-pain-treatment-cecilton-md'],
+  },
+  {
+    slug: 'fast-blood-test-lab-near-main-street-elkton-quick-on-site-diagnostic-testing-at-chesapeake-wellness-center', tag: 'Lab Testing', date: '2026-08-03',
+    title: 'Fast Blood Test Lab Near Main Street, Elkton', excerpt: 'On-site LabCorp blood testing for preventive screening, chronic care monitoring and fast results.',
+    img: '/images/lab-1.webp', alt: 'A doctor performing a quick lab test on a patient',
+    intro: 'Our Main Street office in Elkton offers on-site lab testing through LabCorp, overseen by Dr. Paul Katz, DO.',
+    sections: [
+      { h: 'Why blood work matters', p: ['Blood tests can show problems before symptoms appear, check whether medicines are working and show how organs are doing. You may need testing if you have unexplained tiredness, frequent thirst or urination, dizziness or headaches, joint pain or unplanned weight changes.'] },
+      { h: 'Home tools or lab testing', p: ['Glucose meters and blood pressure cuffs are great for daily tracking but cannot replace a lab. Blood draws at a certified lab allow broader panels, such as metabolic, lipid, thyroid and kidney tests.'] },
+      { h: 'What we offer', list: ['Preventive panels: blood counts, cholesterol, glucose and thyroid screening', 'Chronic care: A1C, kidney function and electrolytes', 'Specialty testing: safety screens, toxicology and hormone levels', 'Required physicals: lab work for employment, sports or CDL'] },
+      { h: 'Why choose us', p: ['The lab sits inside the primary care clinic, so results go straight to your provider. Many insurers are accepted, including Medicare and Maryland Medicaid plans.'] },
+    ],
+    related: ['uncontrolled-blood-sugar-symptoms-who-to-see-in-elkton-md', '5-ways-to-prevent-common-diabetes-complications'],
+  },
+  {
+    slug: 'sharp-lower-back-pain-passing-kidney-stones-in-cecilton-md-what-to-expect-and-when-to-seek-care', tag: 'Kidney Care', date: '2026-08-03',
+    title: 'Sharp Lower Back Pain and Kidney Stones in Cecilton: What to Expect', excerpt: 'The sudden, intense pain of passing a kidney stone, and when to get care.',
+    img: '/images/kid-1.webp', alt: 'A medical professional holding a tablet during a kidney exam visit',
+    intro: 'Is it a strained muscle or a kidney stone? The two can feel alike at first, but there are clues.',
+    sections: [
+      { h: 'Muscle strain or stone?', list: ['Stone pain often starts high in the flank and moves toward the lower belly and groin', 'Muscle pain is usually dull and eases when you change position', 'Stone pain comes in sharp, wave-like spasms and makes it hard to sit still', 'Warning signs: blood or dark urine, cloudy or foul-smelling urine, burning, urgency, nausea and vomiting'] },
+      { h: 'Small stones at home', p: ['Stones under about 4 to 5 millimeters often pass on their own. Drink plenty of water, ask your provider about using an over-the-counter anti-inflammatory for cramping, and strain your urine so the stone can be tested.'] },
+      { h: 'When to get care', p: ['Get care if pain is not controlled at home, you cannot keep fluids down, you have fever or chills, you see blood in your urine or you cannot urinate.'] },
+      { h: 'How we help', p: ['On-site LabCorp testing checks blood and urine for kidney function and infection. Dr. Katz finds the cause and manages your pain. Osteopathic manipulative treatment may ease muscle spasm in the back and pelvis, and we build a plan for water, diet and monitoring.'] },
+    ],
+    related: ['5-things-you-can-do-to-help-prevent-kidney-stones', 'severe-flank-pain-treatment-cecilton-md'],
+  },
+  {
+    slug: 'understanding-how-suboxone-helps-patients-kick-opioid-addiction', tag: 'Addiction Medicine', date: '2025-10-31',
+    title: 'Understanding How Suboxone Helps Patients Kick Opioid Addiction', excerpt: 'How Suboxone, combined with a full treatment program, supports recovery from opioid addiction.',
+    img: '/images/add-2.webp', alt: 'A doctor giving a patient support and medical advice',
+    intro: 'Suboxone is a prescription medicine that contains buprenorphine and naloxone. It is a cornerstone of medication-assisted treatment (MAT) for opioid use disorder.',
+    sections: [
+      { h: 'How it works', list: ['Eases withdrawal: buprenorphine gives the brain enough opioid-receptor activity to ease nausea, aches, anxiety and poor sleep without a full high', 'Curbs cravings so you can focus on therapy and healthy changes', 'Discourages misuse: naloxone stays quiet when taken as prescribed, but causes unpleasant withdrawal if injected', 'Steadies brain chemistry by blocking the effects of other opioids'] },
+      { h: 'Benefits in recovery', list: ['You take it at home, so no daily clinic visit is needed', 'Fewer cravings may help you stay in treatment longer', 'It may lower the risk of overdose if a relapse happens'] },
+      { h: 'The value of a full program', p: ['Suboxone works best with counseling, behavioral therapy and peer support, along with care for conditions such as anxiety and depression.'] },
+    ],
+    related: ['suboxone-doctor-accepting-maryland-medicaid', 'suboxone-addiction-clinic-accepting-medicaid-in-elkton-md'],
+  },
+  {
+    slug: '5-ways-to-prevent-common-diabetes-complications', tag: 'Diabetes', date: '2025-10-31',
+    title: '5 Ways to Prevent Common Diabetes Complications', excerpt: 'Five management tips for avoiding problems from long-term high blood sugar.',
+    img: '/images/dbp-1.webp', alt: 'A man having his blood sugar checked',
+    intro: 'Poorly managed diabetes can harm nerves and blood vessels. That can lead to heart disease, nerve damage, foot ulcers, vision loss, kidney disease and gum disease. These five habits can help.',
+    sections: [
+      { h: '1. Stay consistent with your plan', p: ['Check your blood sugar, eat a balanced diet, move daily and take medicines as prescribed. A care team can include your doctor, a dietitian, an eye doctor and a podiatrist.'] },
+      { h: '2. Protect your heart', p: ['High blood pressure and high cholesterol are even riskier with diabetes. Keep both under control.'] },
+      { h: '3. Look after your feet', p: ['Check your feet each day for cuts, blisters or sores, keep them moisturized, trim toenails with care and see a provider about slow-healing injuries.'] },
+      { h: '4. Quit smoking', p: ['Smoking worsens diabetes and raises the risk of heart disease, nerve damage and poor circulation. Benefits of quitting begin quickly.'] },
+      { h: '5. Keep up with checkups', p: ['Plan a yearly wellness exam, two to four diabetes checkups a year, dental visits twice a year, a yearly eye exam and podiatry visits if needed.'] },
+    ],
+    related: ['uncontrolled-blood-sugar-symptoms-who-to-see-in-elkton-md', 'fast-blood-test-lab-near-main-street-elkton-quick-on-site-diagnostic-testing-at-chesapeake-wellness-center'],
+  },
+  {
+    slug: '5-things-you-can-do-to-help-prevent-kidney-stones', tag: 'Kidney Care', date: '2025-10-31',
+    title: '5 Things You Can Do to Help Prevent Kidney Stones', excerpt: 'Healthy habits that can help lower your risk of kidney stones.',
+    img: '/images/kid-1.webp', alt: 'A medical professional holding a tablet during a kidney exam visit',
+    intro: 'Kidney stones are hard deposits of minerals and salts that form when substances such as calcium, oxalate and uric acid become too concentrated in urine. Small stones may pass without pain, but larger ones can block the urinary tract.',
+    sections: [
+      { h: 'Symptoms to watch for', p: ['Back or side pain, pink or brown urine, painful urination, nausea, and fever if there is an infection. Call the office if you notice these.'] },
+      { h: '1. Drink enough water', p: ['Steady water through the day keeps urine dilute. Many people aim for roughly 8 to 10 glasses, and more when it is hot or you are active.'] },
+      { h: '2. Adjust your diet', p: ['Cut back on salt, read labels and limit high-oxalate foods such as spinach, nuts and chocolate. Get calcium from food in moderation rather than from supplements, and go easy on animal protein and sugary drinks.'] },
+      { h: '3. Keep a healthy weight', p: ['Balanced eating and regular exercise support this.'] },
+      { h: '4. Review your medicines', p: ['Some drugs and supplements can raise risk. Do not stop a prescription on your own. Ask us to review it with you.'] },
+      { h: '5. See your doctor', p: ['Conditions such as hyperparathyroidism, gout and repeat urinary infections raise risk and need proper care.'] },
+    ],
+    related: ['sharp-lower-back-pain-passing-kidney-stones-in-cecilton-md-what-to-expect-and-when-to-seek-care', 'severe-flank-pain-treatment-cecilton-md'],
+  },
+  {
+    slug: 'how-often-should-i-have-pap-smear-and-hpv-testing', tag: 'Women\u2019s Health', date: '2025-10-31',
+    title: 'How Often Should I Have a Pap Smear and HPV Testing?', excerpt: 'Cervical cancer screening guidelines change with age. Here is a simple guide.',
+    img: '/images/gyn-1.webp', alt: 'A doctor talking with a female patient',
+    intro: 'Both tests use cells taken from the cervix, but they check for different things. A Pap smear looks for abnormal cells that could lead to cancer. HPV testing looks for high-risk strains of the virus. A co-test does both.',
+    sections: [
+      { h: 'Guidelines by age (American Cancer Society, 2020)', list: ['Ages 21 to 24: no routine screening unless your risk is higher', 'Ages 25 to 29: HPV testing every five years is preferred. A Pap test every three years is an option', 'Ages 30 to 65: HPV testing every five years is preferred. Co-testing every five years or a Pap test every three years is also acceptable', 'Age 65 and older: screening may stop after regular normal results over the past 10 years and no history of precancer'] },
+      { h: 'Special situations', list: ['After a hysterectomy: if the cervix was removed for a non-cancer reason, you may not need more tests. If it was removed for cancer or precancer, screening may still be needed', 'Higher risk: a history of abnormal results, a weakened immune system or a partner with HPV may call for more frequent testing', 'The HPV vaccine does not replace routine screening'] },
+      { h: 'Talk with your provider', p: ['Guidelines are a starting point. Your provider will help set the right schedule for you.'] },
+    ],
+    related: ['uncontrolled-blood-sugar-symptoms-who-to-see-in-elkton-md', 'fast-blood-test-lab-near-main-street-elkton-quick-on-site-diagnostic-testing-at-chesapeake-wellness-center'],
+  },
+];
+
+export const fmtDate = (d: string) => new Date(d + 'T12:00:00').toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric' });
+export const readMins = (p: Post) => Math.max(2, Math.round((p.intro + p.sections.map((s) => (s.p ?? []).join(' ') + (s.list ?? []).join(' ')).join(' ')).split(/\s+/).length / 200));

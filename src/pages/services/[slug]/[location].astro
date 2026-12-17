@@ -1,0 +1,34 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import Footer from '../../../components/astro/Footer.astro';
+import Header from '../../../components/react/Header';
+import { ServiceHero, ServiceOverview, ServiceFit, ServiceBenefits, ServiceLocal, ServiceSteps, ServiceFaq, ServiceOthers } from '../../../components/react/ServicePage';
+import Testimonials from '../../../components/react/Testimonials';
+import Locations from '../../../components/react/Locations';
+import Contact from '../../../components/react/Contact';
+import { SERVICE_CONTENT, OFFICES, localize } from '../../../lib/serviceContent';
+
+export function getStaticPaths() {
+  return Object.keys(SERVICE_CONTENT).flatMap((slug) =>
+    OFFICES.map((o) => ({ params: { slug, location: o.id }, props: { c: localize(SERVICE_CONTENT[slug], o) } })),
+  );
+}
+const { c } = Astro.props;
+---
+<BaseLayout title={c.seoTitle} description={c.description}>
+  <Header client:load />
+  <main id="main">
+    <ServiceHero c={c} client:load />
+    <ServiceOverview c={c} client:visible />
+    <ServiceFit c={c} client:visible />
+    <ServiceLocal c={c} client:visible />
+    <ServiceBenefits c={c} client:visible />
+    <ServiceSteps c={c} client:visible />
+    <ServiceFaq c={c} client:visible />
+    <ServiceOthers current={c.slug} client:visible />
+    <Testimonials client:visible />
+    <Locations client:visible />
+    <Contact client:visible />
+  </main>
+  <Footer />
+</BaseLayout>

@@ -1,0 +1,19 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Footer from '../../components/astro/Footer.astro';
+import Header from '../../components/react/Header';
+import { ArticleHero, ArticleBody } from '../../components/react/BlogPages';
+import Contact from '../../components/react/Contact';
+import { POSTS } from '../../lib/blog';
+export function getStaticPaths() { return POSTS.map((p) => ({ params: { slug: p.slug }, props: { p } })); }
+const { p } = Astro.props;
+---
+<BaseLayout title={`${p.title} | Chesapeake Wellness Center`} description={p.excerpt + ' Call 410-275-8156.'}>
+  <Header client:load />
+  <main id="main">
+    <ArticleHero p={p} client:load />
+    <ArticleBody p={p} client:visible />
+    <Contact client:visible />
+  </main>
+  <Footer />
+</BaseLayout>

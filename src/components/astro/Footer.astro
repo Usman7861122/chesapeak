@@ -1,0 +1,53 @@
+---
+import { SITE, NAV } from '../../lib/data';
+---
+<footer class="bg-navy-950 text-white/80">
+  <div class="container-x grid gap-12 py-16 md:grid-cols-[1.3fr_1fr_1fr_1.2fr]">
+    <div>
+      <img src="/images/logo-light.webp" alt="Chesapeake Wellness Center" width="1221" height="248" class="h-11 w-auto" loading="lazy" />
+      <p class="mt-5 max-w-xs text-[0.95rem] leading-relaxed">Empowering healthier lives through compassionate, patient-centered care you can trust.</p>
+    </div>
+    <nav aria-label="Footer">
+      <h2 class="font-sans text-[0.75rem] font-semibold uppercase tracking-[0.25em] text-gold-300">Explore</h2>
+      <ul class="mt-4 space-y-1">
+        {NAV.map((l) => <li><a href={l.href} class="inline-flex min-h-9 items-center hover:text-gold-300">{l.label}</a></li>)}
+        <li><a href="/testimonials" class="inline-flex min-h-9 items-center hover:text-gold-300">Testimonials</a></li>
+        <li><a href="/contact" class="inline-flex min-h-9 items-center hover:text-gold-300">Contact</a></li>
+      </ul>
+    </nav>
+    <div>
+      <h2 class="font-sans text-[0.75rem] font-semibold uppercase tracking-[0.25em] text-gold-300">Services</h2>
+      <ul class="mt-4 space-y-1">
+        <li><a href="/services/family-medicine" class="inline-flex min-h-9 items-center hover:text-gold-300">Family Medicine</a></li>
+        <li><a href="/services/addiction-medicine" class="inline-flex min-h-9 items-center hover:text-gold-300">Addiction Medicine</a></li>
+        <li><a href="/services/cdl-dot-exams" class="inline-flex min-h-9 items-center hover:text-gold-300">CDL &amp; DOT Exams</a></li>
+        <li><a href="/services" class="inline-flex min-h-9 items-center hover:text-gold-300">All Services</a></li>
+      </ul>
+    </div>
+    <div>
+      <h2 class="font-sans text-[0.75rem] font-semibold uppercase tracking-[0.25em] text-gold-300">Visit Us</h2>
+      <address class="mt-4 space-y-4 text-[0.95rem] not-italic">
+        {SITE.locations.map((l) => <p><strong class="text-white">{l.name}</strong><br />{l.street}<br />{l.city}</p>)}
+        <p><a href={SITE.phoneHref} class="font-semibold text-white hover:text-gold-300">{SITE.phone}</a></p>
+      </address>
+    </div>
+  </div>
+  <div class="border-t border-white/10">
+    <div class="container-x flex flex-col items-center justify-between gap-3 py-6 text-[0.82rem] sm:flex-row">
+      <p>&copy; {new Date().getFullYear()} {SITE.name}. All rights reserved.</p>
+      <ul class="flex flex-wrap justify-center gap-x-5 gap-y-1">
+        <li><a href="/terms" class="inline-flex min-h-9 items-center hover:text-gold-300">Terms &amp; Conditions</a></li>
+        <li><a href="/privacy" class="inline-flex min-h-9 items-center hover:text-gold-300">Privacy Policy</a></li>
+        <li><a href="/notice-of-privacy-practices" class="inline-flex min-h-9 items-center hover:text-gold-300">Notice of Privacy Practices</a></li>
+        <li><a href="/cookie-policy" class="inline-flex min-h-9 items-center hover:text-gold-300">Cookie Policy</a></li>
+        <li><a href="/medical-disclaimer" class="inline-flex min-h-9 items-center hover:text-gold-300">Medical Disclaimer</a></li>
+        <li><a href="/accessibility" class="inline-flex min-h-9 items-center hover:text-gold-300">Accessibility</a></li>
+        <li><button type="button" id="open-cookies" class="inline-flex min-h-9 items-center hover:text-gold-300">Cookie settings</button></li>
+        <li><a href="/sitemap" class="inline-flex min-h-9 items-center hover:text-gold-300">Sitemap</a></li>
+      </ul>
+    </div>
+  </div>
+</footer>
+<script>
+  document.getElementById('open-cookies')?.addEventListener('click', () => window.dispatchEvent(new Event('cwc:open-cookies')));
+</script>

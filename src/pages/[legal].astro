@@ -1,0 +1,17 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Footer from '../components/astro/Footer.astro';
+import Header from '../components/react/Header';
+import { LegalHero, LegalBody } from '../components/react/LegalPage';
+import { LEGAL } from '../lib/legal';
+export function getStaticPaths() { return LEGAL.map((d) => ({ params: { legal: d.slug }, props: { d } })); }
+const { d } = Astro.props;
+---
+<BaseLayout title={`${d.title} | Chesapeake Wellness Center`} description={d.description}>
+  <Header client:load />
+  <main id="main">
+    <LegalHero d={d} client:load />
+    <LegalBody d={d} client:visible />
+  </main>
+  <Footer />
+</BaseLayout>

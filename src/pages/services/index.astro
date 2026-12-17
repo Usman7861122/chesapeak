@@ -1,0 +1,26 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Footer from '../../components/astro/Footer.astro';
+import Header from '../../components/react/Header';
+import { ServicesHero, ServicesCatalog, ServicesCategories } from '../../components/react/ServicesPages';
+import Insurance from '../../components/react/Insurance';
+import Testimonials from '../../components/react/Testimonials';
+import Locations from '../../components/react/Locations';
+import Contact from '../../components/react/Contact';
+---
+<BaseLayout
+  title="Our Services | Family Medicine, Addiction Medicine & More in Elkton & Cecilton, MD"
+  description="Explore all services at Chesapeake Wellness Center in Elkton and Cecilton, Maryland: family medicine, addiction medicine, DOT and CDL exams, chronic care, injections and on-site LabCorp testing."
+>
+  <Header client:load />
+  <main id="main">
+    <ServicesHero client:load />
+    <ServicesCatalog client:visible />
+    <ServicesCategories client:visible />
+    <Insurance client:visible />
+    <Testimonials client:visible />
+    <Locations client:visible />
+    <Contact client:visible />
+  </main>
+  <Footer />
+</BaseLayout>

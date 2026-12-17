@@ -1,0 +1,26 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Footer from '../../components/astro/Footer.astro';
+import Header from '../../components/react/Header';
+import { ProviderHero, ProviderAbout, ProviderCare, ProviderFaq, OtherProviders } from '../../components/react/ProvidersPages';
+import Testimonials from '../../components/react/Testimonials';
+import Locations from '../../components/react/Locations';
+import Contact from '../../components/react/Contact';
+import { PROVIDERS } from '../../lib/providers';
+export function getStaticPaths() { return PROVIDERS.map((p) => ({ params: { slug: p.slug }, props: { p } })); }
+const { p } = Astro.props;
+---
+<BaseLayout title={`${p.name} | ${p.role} in Elkton & Cecilton, MD`} description={p.description}>
+  <Header client:load />
+  <main id="main">
+    <ProviderHero p={p} client:load />
+    <ProviderAbout p={p} client:visible />
+    <ProviderCare p={p} client:visible />
+    <ProviderFaq p={p} client:visible />
+    <OtherProviders current={p.slug} client:visible />
+    <Testimonials client:visible />
+    <Locations client:visible />
+    <Contact client:visible />
+  </main>
+  <Footer />
+</BaseLayout>

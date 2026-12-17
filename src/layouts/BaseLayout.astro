@@ -1,0 +1,58 @@
+---
+import '@fontsource-variable/lora';
+import '@fontsource-variable/lora/wght-italic.css';
+import '@fontsource-variable/open-sans';
+import '../styles/global.css';
+import { SITE } from '../lib/data';
+import CookieBanner from '../components/react/CookieBanner';
+
+interface Props { title: string; description: string; }
+const { title, description } = Astro.props;
+const canonical = Astro.site ? new URL(Astro.url.pathname, Astro.site).href : undefined;
+
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@type': ['MedicalClinic', 'LocalBusiness'],
+  name: SITE.name,
+  description,
+  telephone: SITE.phone,
+  medicalSpecialty: ['PrimaryCare', 'Osteopathic'],
+  areaServed: SITE.areas,
+  department: SITE.locations.map((l) => ({
+    '@type': 'MedicalClinic',
+    name: `${SITE.name} – ${l.name}`,
+    telephone: SITE.phone,
+    address: {
+      '@type': 'PostalAddress',
+      streetAddress: l.street,
+      addressLocality: l.city.split(',')[0],
+      addressRegion: 'MD',
+      postalCode: l.city.slice(-5),
+      addressCountry: 'US',
+    },
+  })),
+};
+---
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    {canonical && <link rel="canonical" href={canonical} />}
+    <meta name="theme-color" content="#0b1f3f" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:image" content="/images/hero.webp" />
+    <link rel="icon" href="/favicon.svg" />
+    <link rel="preload" as="image" href="/images/hero.webp" fetchpriority="high" />
+    <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />
+  </head>
+  <body>
+    <a href="#main" class="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[100] focus:rounded-md focus:bg-gold-400 focus:px-4 focus:py-2 focus:text-navy-950">Skip to content</a>
+    <slot />
+    <CookieBanner client:idle />
+  </body>
+</html>

@@ -1,0 +1,14 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Footer from '../components/astro/Footer.astro';
+import Header from '../components/react/Header';
+import { ContactHero, ContactForm } from '../components/react/FormPages';
+---
+<BaseLayout title="Contact Us | Chesapeake Wellness Center in Elkton & Cecilton, MD" description="Contact Chesapeake Wellness Center. Offices at 251 S. Bohemia Ave., Cecilton and 105 East Main Street, Elkton, Maryland. Call 410-275-8156.">
+  <Header client:load />
+  <main id="main">
+    <ContactHero client:load />
+    <ContactForm client:load />
+  </main>
+  <Footer />
+</BaseLayout>

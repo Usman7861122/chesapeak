@@ -1,0 +1,16 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Footer from '../components/astro/Footer.astro';
+import Header from '../components/react/Header';
+import { TestimonialsHero, TestimonialsGrid } from '../components/react/TestimonialsPage';
+import Contact from '../components/react/Contact';
+---
+<BaseLayout title="Patient Testimonials | Chesapeake Wellness Center in Elkton & Cecilton, MD" description="Read what patients say about Dr. Paul Katz, Patricia Powell, CFNP and the team at Chesapeake Wellness Center in Elkton and Cecilton, Maryland.">
+  <Header client:load />
+  <main id="main">
+    <TestimonialsHero client:load />
+    <TestimonialsGrid client:visible />
+    <Contact client:visible />
+  </main>
+  <Footer />
+</BaseLayout>

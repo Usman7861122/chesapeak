@@ -1,0 +1,22 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Footer from '../components/astro/Footer.astro';
+import Header from '../components/react/Header';
+import { SITE } from '../lib/data';
+---
+<BaseLayout title="Page not found | Chesapeake Wellness Center" description="Sorry, we could not find that page.">
+  <Header client:load />
+  <main id="main" class="bg-navy-950 text-white">
+    <div class="container-x py-24 text-center md:py-36">
+      <p class="eyebrow text-gold-300">Error 404</p>
+      <h1 class="mt-3 text-4xl font-semibold md:text-6xl">We could not find <span class="gold-text italic">that page</span></h1>
+      <p class="mx-auto mt-6 max-w-xl text-lg text-white/80">The page may have moved. Try one of these links, or call us at {SITE.phone}.</p>
+      <div class="mt-9 flex flex-col items-center justify-center gap-3 sm:flex-row">
+        <a href="/" class="btn btn-gold">Go to Home</a>
+        <a href="/services" class="btn btn-ghost-light">Our Services</a>
+        <a href="/contact" class="btn btn-ghost-light">Contact Us</a>
+      </div>
+    </div>
+  </main>
+  <Footer />
+</BaseLayout>

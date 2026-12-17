@@ -1,0 +1,16 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Footer from '../../components/astro/Footer.astro';
+import Header from '../../components/react/Header';
+import { BlogHero, BlogGrid } from '../../components/react/BlogPages';
+import Contact from '../../components/react/Contact';
+---
+<BaseLayout title="Health Blog | Chesapeake Wellness Center in Elkton & Cecilton, MD" description="Plain-language health articles from Chesapeake Wellness Center: diabetes, blood pressure, kidney stones, osteopathic care, addiction medicine and more. Call 410-275-8156.">
+  <Header client:load />
+  <main id="main">
+    <BlogHero client:load />
+    <BlogGrid client:visible />
+    <Contact client:visible />
+  </main>
+  <Footer />
+</BaseLayout>

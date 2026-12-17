@@ -1,0 +1,18 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Footer from '../components/astro/Footer.astro';
+import Header from '../components/react/Header';
+import { AppointmentHero, AppointmentForm } from '../components/react/FormPages';
+import Insurance from '../components/react/Insurance';
+import Locations from '../components/react/Locations';
+---
+<BaseLayout title="Request an Appointment | Chesapeake Wellness Center in Elkton & Cecilton, MD" description="Request an appointment at Chesapeake Wellness Center in Elkton or Cecilton, Maryland. New patients welcome. Call 410-275-8156.">
+  <Header client:load />
+  <main id="main">
+    <AppointmentHero client:load />
+    <AppointmentForm client:load />
+    <Insurance client:visible />
+    <Locations client:visible />
+  </main>
+  <Footer />
+</BaseLayout>

@@ -1,0 +1,36 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Footer from '../components/astro/Footer.astro';
+import Header from '../components/react/Header';
+import Hero from '../components/react/Hero';
+import About from '../components/react/About';
+import Services from '../components/react/Services';
+import Provider from '../components/react/Provider';
+import Team from '../components/react/Team';
+import Parallax from '../components/react/Parallax';
+import Insurance from '../components/react/Insurance';
+import Testimonials from '../components/react/Testimonials';
+import Blog from '../components/react/Blog';
+import Locations from '../components/react/Locations';
+import Contact from '../components/react/Contact';
+---
+<BaseLayout
+  title="Chesapeake Wellness Center | Family Practice & Addiction Medicine in Elkton & Cecilton, MD"
+  description="Family practice, addiction medicine and DOT & CDL physicals with Dr. Paul Katz, DO in Elkton and Cecilton, Maryland. Most major insurance accepted. Call 410-275-8156."
+>
+  <Header client:load />
+  <main id="main">
+    <Hero client:load />
+    <About client:visible />
+    <Services client:visible />
+    <Provider client:visible />
+    <Team client:visible />
+    <Parallax client:visible />
+    <Insurance client:visible />
+    <Testimonials client:visible />
+    <Blog client:visible />
+    <Locations client:visible />
+    <Contact client:visible />
+  </main>
+  <Footer />
+</BaseLayout>
