@@ -87,18 +87,13 @@ export default function CookieBanner() {
     <>
       <AnimatePresence>
         {banner && (
-          <motion.section role="region" aria-label="Cookie consent" initial={reduce ? false : { y: 40, opacity: 0 }} animate={{ y: 0, opacity: 1 }} exit={reduce ? undefined : { y: 40, opacity: 0 }} transition={{ duration: 0.45, ease: 'easeOut' }}
-            className="fixed inset-x-3 bottom-3 z-[90] mx-auto max-w-4xl rounded-2xl border border-gold-400/60 bg-navy-950 p-5 text-white shadow-2xl sm:inset-x-6 sm:bottom-6 sm:p-6">
-            <div className="flex flex-col gap-5 md:flex-row md:items-center">
-              <div className="flex-1">
-                <h2 className="font-serif text-lg font-semibold">We value your privacy</h2>
-                <p className="mt-1.5 text-[0.92rem] leading-relaxed text-white/80">We use necessary cookies to keep this site working. With your permission we would also like to use cookies to remember your settings and understand how the site is used. You choose. Read our <a href="/cookie-policy" className="font-semibold text-gold-300 underline">Cookie Policy</a>.</p>
-              </div>
-              <div className="flex flex-col gap-2.5 sm:flex-row md:flex-col lg:flex-row">
-                <button type="button" onClick={() => finish(all)} className="btn btn-gold !min-h-11 !px-5">Accept all</button>
-                <button type="button" onClick={() => finish(none)} className="btn btn-ghost-light !min-h-11 !px-5">Reject non-essential</button>
-                <button type="button" onClick={() => { opener.current = document.activeElement as HTMLElement; setModal(true); }} className="inline-flex min-h-11 items-center justify-center px-3 text-sm font-semibold text-gold-300 underline underline-offset-4">Customize</button>
-              </div>
+          <motion.section role="region" aria-label="Cookie consent" initial={reduce ? false : { y: 24, opacity: 0 }} animate={{ y: 0, opacity: 1 }} exit={reduce ? undefined : { y: 24, opacity: 0 }} transition={{ duration: 0.4, ease: 'easeOut' }}
+            className="fixed bottom-3 left-3 right-3 z-[90] rounded-xl border border-gold-400/60 bg-navy-950 p-4 text-white shadow-2xl sm:right-auto sm:max-w-sm">
+            <p className="text-[0.85rem] leading-snug text-white/85"><span className="font-semibold text-white">We use cookies.</span> Necessary ones keep the site working; the rest are your choice. <a href="/cookie-policy" className="font-semibold text-gold-300 underline">Learn more</a></p>
+            <div className="mt-3 flex flex-wrap items-center gap-2">
+              <button type="button" onClick={() => finish(all)} className="btn btn-gold !min-h-11 !px-4 !py-1.5 !text-[0.85rem]">Accept all</button>
+              <button type="button" onClick={() => finish(none)} className="btn btn-ghost-light !min-h-11 !px-4 !py-1.5 !text-[0.85rem]">Reject</button>
+              <button type="button" onClick={() => { opener.current = document.activeElement as HTMLElement; setModal(true); }} className="inline-flex min-h-11 items-center px-2 text-[0.85rem] font-semibold text-gold-300 underline underline-offset-4">Customize</button>
             </div>
           </motion.section>
         )}
